@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "BebasPutar",
+    "slug": "bebasputar-app",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#000000",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.bebasputar.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#000000"
+      },
+      "package": "com.bebasputar.app"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "scheme": "bebasputar"
+  }
+}
+
